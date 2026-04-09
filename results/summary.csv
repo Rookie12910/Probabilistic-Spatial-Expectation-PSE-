@@ -1,0 +1,4 @@
+method,total_images,both_detected,detection_rate_%,size_correct_when_detected,size_accuracy_of_detected_%,size_accuracy_overall_%,mean_area_ratio,mean_ratio_margin
+boxdiff,199,155,77.9,60,38.7,30.2,1.7176,-0.27
+pse,199,149,74.9,34,22.8,17.1,20.7027,-18.6139
+sdxl,199,142,71.4,29,20.4,14.6,4.2525,-1.3432
